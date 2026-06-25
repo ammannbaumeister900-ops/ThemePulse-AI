@@ -112,3 +112,17 @@ docker compose -f docker-compose.prod.yml up -d --build
 ```bash
 sh scripts/deploy-prod.sh
 ```
+
+生产环境手动刷新真实数据：
+
+```bash
+sh scripts/refresh-mainline-data.sh
+```
+
+服务器已配置工作日自动刷新任务：
+
+```cron
+30 16 * * 1-5 flock -n /tmp/themepulse-refresh.lock sh /opt/ThemePulse-AI/scripts/refresh-mainline-data.sh >> /var/log/themepulse-refresh.log 2>&1
+```
+
+该任务使用服务器本地时区 `Asia/Shanghai`，在周一到周五 16:30 拉取真实数据、写入 `backend/data/mainline_signals.json`，并重启后端容器。

@@ -2,11 +2,12 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-COPY requirements.txt .
+COPY backend/requirements.txt .
 RUN pip install --no-cache-dir -i https://pypi.tuna.tsinghua.edu.cn/simple -r requirements.txt
 
-COPY app ./app
-COPY data ./data
+COPY backend/app ./app
+COPY backend/data ./data
+COPY scripts/import-mainline-data.py ./scripts/import-mainline-data.py
 
 EXPOSE 8000
 
