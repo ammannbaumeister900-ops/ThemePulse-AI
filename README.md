@@ -90,3 +90,25 @@ C:\Users\admin\.cache\codex-runtimes\codex-primary-runtime\dependencies\python\p
 ```
 
 生成成功后，后端会自动读取 `backend/data/mainline_signals.json`，不再回落到样例数据。
+
+## 生产部署
+
+项目提供 Docker Compose 生产配置，默认对外暴露：
+
+```text
+http://134.175.189.189:8888/
+```
+
+服务器需要安装 `git`、`docker` 和 `docker compose`，并开放 TCP `8888` 端口。部署命令：
+
+```bash
+git clone https://github.com/ammannbaumeister900-ops/ThemePulse-AI.git
+cd ThemePulse-AI
+docker compose -f docker-compose.prod.yml up -d --build
+```
+
+后续更新：
+
+```bash
+sh scripts/deploy-prod.sh
+```
