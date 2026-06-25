@@ -1,0 +1,15 @@
+node_modules/
+.next/
+__pycache__/
+*.pyc
+*.log
+
+.agents/
+.codex/
+
+backend-open.*.log
+frontend-open.*.log
+
+.env
+.env.*
+!.env.example

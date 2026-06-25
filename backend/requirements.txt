@@ -1,0 +1,6 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+pydantic==2.13.4
+akshare==1.16.95
+pandas==2.2.3
+requests==2.32.5

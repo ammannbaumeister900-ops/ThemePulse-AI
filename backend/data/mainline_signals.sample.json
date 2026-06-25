@@ -1,0 +1,38 @@
+{
+  "market": {
+    "as_of": "2026-06-21",
+    "heat_level": "medium",
+    "lifecycle_stage": "starting",
+    "summary": "外部数据源驱动的主线判断示例。请替换为真实行情、资金、热度和证据计算结果。",
+    "risk_appetite": "medium",
+    "stance": "balanced"
+  },
+  "records": [
+    {
+      "theme_id": 301,
+      "name": "示例AI上游材料",
+      "kind": "opportunity",
+      "chain_position": "AI服务器 → 上游材料",
+      "chain_node_ids": ["materials"],
+      "metrics": {
+        "fundamental_score": 82,
+        "fund_score": 70,
+        "heat_score": 35,
+        "heat_delta_7d": 16,
+        "heat_delta_30d": 22,
+        "expectation_gap_score": 78,
+        "transmission_score": 72,
+        "overseas_mapping_score": 65,
+        "catalyst_score": 68,
+        "price_position_score": 42
+      },
+      "reason": "外部证据显示基本面增强但市场热度仍不高。",
+      "action": "重点跟踪，等待低位放量或回调企稳。",
+      "risk_hint": "等待订单和业务占比验证。",
+      "confidence": "high",
+      "evidence_count": 5,
+      "stock_role_type": "核心受益股",
+      "evidence_href": "/themes/301"
+    }
+  ]
+}

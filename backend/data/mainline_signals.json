@@ -1,0 +1,1692 @@
+{
+  "market": {
+    "as_of": "2026-06-24",
+    "heat_level": "medium",
+    "lifecycle_stage": "rising",
+    "summary": "已导入同花顺真实板块数据，共识别 10 个 AI 产业链相关主题；当前平均热度分 55.0。",
+    "risk_appetite": "medium",
+    "stance": "balanced"
+  },
+  "records": [
+    {
+      "theme_id": 1001,
+      "name": "半导体",
+      "kind": "risk",
+      "chain_position": "AI产业链 -> 算力/AI芯片",
+      "chain_node_ids": [
+        "compute"
+      ],
+      "metrics": {
+        "fundamental_score": 90.0,
+        "fund_score": 90.0,
+        "heat_score": 100.0,
+        "heat_delta_7d": 14.9,
+        "heat_delta_30d": 17.7,
+        "expectation_gap_score": 30.0,
+        "transmission_score": 68,
+        "overseas_mapping_score": 65,
+        "catalyst_score": 72,
+        "price_position_score": 76.5,
+        "crowding_score": 100.0,
+        "invalidation_score": 24,
+        "fund_outflow_score": 68,
+        "catalyst_realization_score": 50,
+        "low_purity_hype_score": 35,
+        "leader_strength_score": 84.9,
+        "leader_stalling_score": 35
+      },
+      "reason": "同花顺行业真实数据：近7日指数变化14.9%，近30日17.7%，最新成交额5115.2亿元。 驱动事件：同花顺行业板块实时摘要",
+      "action": "避免追高，等待热度回落或资金重新确认。",
+      "risk_hint": "该导入使用板块层真实行情，个股业务纯度仍需在详情研究中补充验证。",
+      "confidence": "medium",
+      "evidence_count": 4,
+      "stock_role_type": "板块信号；龙头股：国民技术",
+      "evidence_href": "/themes/1001",
+      "stocks": [
+        {
+          "code": "300077",
+          "name": "国民技术",
+          "pct_change": 15.71,
+          "turnover_amount": 4326000000.0,
+          "purity_score": 100.0,
+          "role_type": "核心受益股",
+          "reason": "半导体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为核心受益股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "300623",
+          "name": "捷捷微电",
+          "pct_change": 10.0,
+          "turnover_amount": 3593000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "半导体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688147",
+          "name": "微导纳米",
+          "pct_change": 8.42,
+          "turnover_amount": 1876000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "半导体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "600360",
+          "name": "华微电子",
+          "pct_change": 9.99,
+          "turnover_amount": 1855000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "半导体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688711",
+          "name": "宏微科技",
+          "pct_change": 13.8,
+          "turnover_amount": 1638000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "半导体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "300046",
+          "name": "台基股份",
+          "pct_change": 12.42,
+          "turnover_amount": 1417000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "半导体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "600171",
+          "name": "上海贝岭",
+          "pct_change": 10.0,
+          "turnover_amount": 1210000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "半导体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688653",
+          "name": "康希通信",
+          "pct_change": 10.48,
+          "turnover_amount": 602000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "半导体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        }
+      ],
+      "detail": {
+        "capital_summary": "板块最新成交额约 5115.2 亿元；已映射 8 只成分股，头部样本：国民技术, 捷捷微电, 微导纳米。",
+        "price_summary": "近7日指数变化 14.9%，近30日变化 17.7%，用于判断中线位置而非日内交易。",
+        "ma20_position": "强于20日趋势",
+        "ma60_position": "高于中期均线",
+        "ma120_position": "高于中期均线",
+        "structure_flags": [
+          "放量突破",
+          "成交额居前",
+          "成分股映射已接入"
+        ],
+        "invalidation_rules": [
+          {
+            "rule_description": "板块成交额连续回落",
+            "current_status": "not_triggered",
+            "evidence": "当前导入记录仍有可用成交额，后续需跟踪连续性。"
+          },
+          {
+            "rule_description": "成分股业务纯度不足",
+            "current_status": "partially_triggered",
+            "evidence": "当前纯度为行情与角色 v1 估算，仍需公告、财报和订单验证。"
+          }
+        ],
+        "catalysts": [
+          {
+            "event_name": "同花顺行业板块实时摘要",
+            "event_type": "行业数据",
+            "event_date": "2026-07-08",
+            "importance_score": 69.9,
+            "expected_impact": "验证板块热度能否转化为基本面或订单证据。",
+            "is_realized": false,
+            "market_reaction_after_realized": "未兑现"
+          }
+        ]
+      }
+    },
+    {
+      "theme_id": 1002,
+      "name": "AI眼镜",
+      "kind": "opportunity",
+      "chain_position": "AI产业链 -> AI应用/智能终端",
+      "chain_node_ids": [
+        "application"
+      ],
+      "metrics": {
+        "fundamental_score": 90.0,
+        "fund_score": 86.5,
+        "heat_score": 79.0,
+        "heat_delta_7d": 9.6,
+        "heat_delta_30d": 3.6,
+        "expectation_gap_score": 43.6,
+        "transmission_score": 68,
+        "overseas_mapping_score": 50,
+        "catalyst_score": 72,
+        "price_position_score": 55.4,
+        "crowding_score": 79.0,
+        "invalidation_score": 24,
+        "fund_outflow_score": 28,
+        "catalyst_realization_score": 50,
+        "low_purity_hype_score": 35,
+        "leader_strength_score": 74.3,
+        "leader_stalling_score": 35
+      },
+      "reason": "同花顺概念真实数据：近7日指数变化9.6%，近30日3.6%，最新成交额3205.3亿元。 驱动事件：AI眼镜黑科技新品集中亮相第四届深圳国际眼镜业博览会",
+      "action": "跟踪指数强度、成交额延续性和龙头股反馈。",
+      "risk_hint": "该导入使用板块层真实行情，个股业务纯度仍需在详情研究中补充验证。",
+      "confidence": "medium",
+      "evidence_count": 4,
+      "stock_role_type": "板块信号；龙头股：--",
+      "evidence_href": "/themes/1002",
+      "stocks": [
+        {
+          "code": "002008",
+          "name": "大族激光",
+          "pct_change": 9.99,
+          "turnover_amount": 17237000000.0,
+          "purity_score": 100.0,
+          "role_type": "核心受益股",
+          "reason": "AI眼镜真实成分股行情映射；角色按成交额、涨跌幅和排序估算为核心受益股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "301489",
+          "name": "思泉新材",
+          "pct_change": 4.62,
+          "turnover_amount": 2253000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI眼镜真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "300005",
+          "name": "探路者",
+          "pct_change": 10.82,
+          "turnover_amount": 1822000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI眼镜真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688181",
+          "name": "八亿时空",
+          "pct_change": 11.2,
+          "turnover_amount": 1212000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI眼镜真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688653",
+          "name": "康希通信",
+          "pct_change": 10.48,
+          "turnover_amount": 602000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI眼镜真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "002047",
+          "name": "宝鹰股份",
+          "pct_change": 9.91,
+          "turnover_amount": 223000000.0,
+          "purity_score": 96.8,
+          "role_type": "中军股",
+          "reason": "AI眼镜真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "601011",
+          "name": "宝泰隆",
+          "pct_change": 10.04,
+          "turnover_amount": 178000000.0,
+          "purity_score": 91.4,
+          "role_type": "中军股",
+          "reason": "AI眼镜真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "605118",
+          "name": "力鼎光电",
+          "pct_change": 10.01,
+          "turnover_amount": 73000000.0,
+          "purity_score": 78.8,
+          "role_type": "弹性股",
+          "reason": "AI眼镜真实成分股行情映射；角色按成交额、涨跌幅和排序估算为弹性股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        }
+      ],
+      "detail": {
+        "capital_summary": "板块最新成交额约 3205.3 亿元；已映射 8 只成分股，头部样本：大族激光, 思泉新材, 探路者。",
+        "price_summary": "近7日指数变化 9.6%，近30日变化 3.6%，用于判断中线位置而非日内交易。",
+        "ma20_position": "强于20日趋势",
+        "ma60_position": "高于中期均线",
+        "ma120_position": "高于中期均线",
+        "structure_flags": [
+          "放量突破",
+          "成交额居前",
+          "成分股映射已接入"
+        ],
+        "invalidation_rules": [
+          {
+            "rule_description": "板块成交额连续回落",
+            "current_status": "not_triggered",
+            "evidence": "当前导入记录仍有可用成交额，后续需跟踪连续性。"
+          },
+          {
+            "rule_description": "成分股业务纯度不足",
+            "current_status": "partially_triggered",
+            "evidence": "当前纯度为行情与角色 v1 估算，仍需公告、财报和订单验证。"
+          }
+        ],
+        "catalysts": [
+          {
+            "event_name": "AI眼镜黑科技新品集中亮相第四届深圳国际眼镜业博览会",
+            "event_type": "行业数据",
+            "event_date": "2026-07-08",
+            "importance_score": 64.6,
+            "expected_impact": "验证板块热度能否转化为基本面或订单证据。",
+            "is_realized": false,
+            "market_reaction_after_realized": "未兑现"
+          }
+        ]
+      }
+    },
+    {
+      "theme_id": 1003,
+      "name": "AI应用",
+      "kind": "opportunity",
+      "chain_position": "AI产业链 -> AI应用/智能终端",
+      "chain_node_ids": [
+        "application"
+      ],
+      "metrics": {
+        "fundamental_score": 90.0,
+        "fund_score": 83.0,
+        "heat_score": 41.5,
+        "heat_delta_7d": 3.7,
+        "heat_delta_30d": -13.8,
+        "expectation_gap_score": 68.0,
+        "transmission_score": 68,
+        "overseas_mapping_score": 50,
+        "catalyst_score": 80,
+        "price_position_score": 29.2,
+        "crowding_score": 41.5,
+        "invalidation_score": 24,
+        "fund_outflow_score": 28,
+        "catalyst_realization_score": 50,
+        "low_purity_hype_score": 59.5,
+        "leader_strength_score": 62.3,
+        "leader_stalling_score": 35
+      },
+      "reason": "同花顺概念真实数据：近7日指数变化3.7%，近30日-13.8%，最新成交额2639.0亿元。 驱动事件：高新区（滨江）首笔 “AI+OPC”专项贷款成功落地",
+      "action": "跟踪指数强度、成交额延续性和龙头股反馈。",
+      "risk_hint": "该导入使用板块层真实行情，个股业务纯度仍需在详情研究中补充验证。",
+      "confidence": "medium",
+      "evidence_count": 4,
+      "stock_role_type": "板块信号；龙头股：--",
+      "evidence_href": "/themes/1003",
+      "stocks": [
+        {
+          "code": "300085",
+          "name": "银之杰",
+          "pct_change": 20.0,
+          "turnover_amount": 4628000000.0,
+          "purity_score": 100.0,
+          "role_type": "核心受益股",
+          "reason": "AI应用真实成分股行情映射；角色按成交额、涨跌幅和排序估算为核心受益股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "603916",
+          "name": "苏博特",
+          "pct_change": 8.25,
+          "turnover_amount": 717000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI应用真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "920790",
+          "name": "联迪信息",
+          "pct_change": 16.05,
+          "turnover_amount": 401000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI应用真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "300149",
+          "name": "睿智医药",
+          "pct_change": 19.95,
+          "turnover_amount": 330000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI应用真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688671",
+          "name": "碧兴物联",
+          "pct_change": 8.55,
+          "turnover_amount": 214000000.0,
+          "purity_score": 99.7,
+          "role_type": "中军股",
+          "reason": "AI应用真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "920367",
+          "name": "新赣江",
+          "pct_change": 27.9,
+          "turnover_amount": 178000000.0,
+          "purity_score": 91.4,
+          "role_type": "中军股",
+          "reason": "AI应用真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "603116",
+          "name": "红蜻蜓",
+          "pct_change": 10.02,
+          "turnover_amount": 128000000.0,
+          "purity_score": 85.4,
+          "role_type": "中军股",
+          "reason": "AI应用真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "603106",
+          "name": "恒银科技",
+          "pct_change": 10.07,
+          "turnover_amount": 118000000.0,
+          "purity_score": 84.2,
+          "role_type": "中军股",
+          "reason": "AI应用真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        }
+      ],
+      "detail": {
+        "capital_summary": "板块最新成交额约 2639.0 亿元；已映射 8 只成分股，头部样本：银之杰, 苏博特, 联迪信息。",
+        "price_summary": "近7日指数变化 3.7%，近30日变化 -13.8%，用于判断中线位置而非日内交易。",
+        "ma20_position": "强于20日趋势",
+        "ma60_position": "低于中期均线，等待企稳",
+        "ma120_position": "低于中期均线，等待企稳",
+        "structure_flags": [
+          "温和震荡",
+          "成交额居前",
+          "成分股映射已接入"
+        ],
+        "invalidation_rules": [
+          {
+            "rule_description": "板块成交额连续回落",
+            "current_status": "not_triggered",
+            "evidence": "当前导入记录仍有可用成交额，后续需跟踪连续性。"
+          },
+          {
+            "rule_description": "成分股业务纯度不足",
+            "current_status": "partially_triggered",
+            "evidence": "当前纯度为行情与角色 v1 估算，仍需公告、财报和订单验证。"
+          }
+        ],
+        "catalysts": [
+          {
+            "event_name": "高新区（滨江）首笔 “AI+OPC”专项贷款成功落地",
+            "event_type": "行业数据",
+            "event_date": "2026-07-08",
+            "importance_score": 58.7,
+            "expected_impact": "验证板块热度能否转化为基本面或订单证据。",
+            "is_realized": false,
+            "market_reaction_after_realized": "未兑现"
+          }
+        ]
+      }
+    },
+    {
+      "theme_id": 1004,
+      "name": "AI智能体",
+      "kind": "opportunity",
+      "chain_position": "AI产业链 -> AI应用/智能终端",
+      "chain_node_ids": [
+        "application"
+      ],
+      "metrics": {
+        "fundamental_score": 90.0,
+        "fund_score": 79.5,
+        "heat_score": 42.5,
+        "heat_delta_7d": 3.9,
+        "heat_delta_30d": -12.8,
+        "expectation_gap_score": 67.4,
+        "transmission_score": 68,
+        "overseas_mapping_score": 50,
+        "catalyst_score": 72,
+        "price_position_score": 30.8,
+        "crowding_score": 42.5,
+        "invalidation_score": 24,
+        "fund_outflow_score": 28,
+        "catalyst_realization_score": 50,
+        "low_purity_hype_score": 59.9,
+        "leader_strength_score": 62.8,
+        "leader_stalling_score": 35
+      },
+      "reason": "同花顺概念真实数据：近7日指数变化3.9%，近30日-12.8%，最新成交额2383.9亿元。 驱动事件：WRITER：2026年企业AI采用调查报告",
+      "action": "跟踪指数强度、成交额延续性和龙头股反馈。",
+      "risk_hint": "该导入使用板块层真实行情，个股业务纯度仍需在详情研究中补充验证。",
+      "confidence": "medium",
+      "evidence_count": 4,
+      "stock_role_type": "板块信号；龙头股：--",
+      "evidence_href": "/themes/1004",
+      "stocks": [
+        {
+          "code": "300077",
+          "name": "国民技术",
+          "pct_change": 15.71,
+          "turnover_amount": 4326000000.0,
+          "purity_score": 100.0,
+          "role_type": "核心受益股",
+          "reason": "AI智能体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为核心受益股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688222",
+          "name": "成都先导",
+          "pct_change": 7.29,
+          "turnover_amount": 961000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI智能体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "002392",
+          "name": "北京利尔",
+          "pct_change": 8.51,
+          "turnover_amount": 801000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI智能体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "301055",
+          "name": "张小泉",
+          "pct_change": 8.46,
+          "turnover_amount": 475000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI智能体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "300440",
+          "name": "运达科技",
+          "pct_change": 7.03,
+          "turnover_amount": 456000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI智能体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "301135",
+          "name": "瑞德智能",
+          "pct_change": 7.18,
+          "turnover_amount": 174000000.0,
+          "purity_score": 90.9,
+          "role_type": "中军股",
+          "reason": "AI智能体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "300167",
+          "name": "ST迪威迅",
+          "pct_change": 19.91,
+          "turnover_amount": 106000000.0,
+          "purity_score": 82.7,
+          "role_type": "中军股",
+          "reason": "AI智能体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "605069",
+          "name": "正和生态",
+          "pct_change": 10.02,
+          "turnover_amount": 88000000.0,
+          "purity_score": 80.6,
+          "role_type": "弹性股",
+          "reason": "AI智能体真实成分股行情映射；角色按成交额、涨跌幅和排序估算为弹性股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        }
+      ],
+      "detail": {
+        "capital_summary": "板块最新成交额约 2383.9 亿元；已映射 8 只成分股，头部样本：国民技术, 成都先导, 北京利尔。",
+        "price_summary": "近7日指数变化 3.9%，近30日变化 -12.8%，用于判断中线位置而非日内交易。",
+        "ma20_position": "强于20日趋势",
+        "ma60_position": "低于中期均线，等待企稳",
+        "ma120_position": "低于中期均线，等待企稳",
+        "structure_flags": [
+          "温和震荡",
+          "成交额居前",
+          "成分股映射已接入"
+        ],
+        "invalidation_rules": [
+          {
+            "rule_description": "板块成交额连续回落",
+            "current_status": "not_triggered",
+            "evidence": "当前导入记录仍有可用成交额，后续需跟踪连续性。"
+          },
+          {
+            "rule_description": "成分股业务纯度不足",
+            "current_status": "partially_triggered",
+            "evidence": "当前纯度为行情与角色 v1 估算，仍需公告、财报和订单验证。"
+          }
+        ],
+        "catalysts": [
+          {
+            "event_name": "WRITER：2026年企业AI采用调查报告",
+            "event_type": "行业数据",
+            "event_date": "2026-07-08",
+            "importance_score": 58.9,
+            "expected_impact": "验证板块热度能否转化为基本面或订单证据。",
+            "is_realized": false,
+            "market_reaction_after_realized": "未兑现"
+          }
+        ]
+      }
+    },
+    {
+      "theme_id": 1005,
+      "name": "中国AI 50",
+      "kind": "opportunity",
+      "chain_position": "AI产业链 -> AI应用/智能终端",
+      "chain_node_ids": [
+        "application"
+      ],
+      "metrics": {
+        "fundamental_score": 84.2,
+        "fund_score": 76.0,
+        "heat_score": 54.5,
+        "heat_delta_7d": 5.0,
+        "heat_delta_30d": -6.3,
+        "expectation_gap_score": 59.6,
+        "transmission_score": 68,
+        "overseas_mapping_score": 50,
+        "catalyst_score": 72,
+        "price_position_score": 40.5,
+        "crowding_score": 54.5,
+        "invalidation_score": 24,
+        "fund_outflow_score": 28,
+        "catalyst_realization_score": 50,
+        "low_purity_hype_score": 35,
+        "leader_strength_score": 64.9,
+        "leader_stalling_score": 35
+      },
+      "reason": "同花顺概念真实数据：近7日指数变化5.0%，近30日-6.3%，最新成交额2014.8亿元。 驱动事件：西湖景区聚力打造“中国数字第一景” AI科创领跑世界遗产新未来",
+      "action": "跟踪指数强度、成交额延续性和龙头股反馈。",
+      "risk_hint": "该导入使用板块层真实行情，个股业务纯度仍需在详情研究中补充验证。",
+      "confidence": "medium",
+      "evidence_count": 4,
+      "stock_role_type": "板块信号；龙头股：--",
+      "evidence_href": "/themes/1005",
+      "stocks": [
+        {
+          "code": "002837",
+          "name": "英维克",
+          "pct_change": 5.41,
+          "turnover_amount": 11189000000.0,
+          "purity_score": 100.0,
+          "role_type": "核心受益股",
+          "reason": "中国AI 50真实成分股行情映射；角色按成交额、涨跌幅和排序估算为核心受益股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "002371",
+          "name": "北方华创",
+          "pct_change": 0.33,
+          "turnover_amount": 7407000000.0,
+          "purity_score": 93.0,
+          "role_type": "中军股",
+          "reason": "中国AI 50真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "603893",
+          "name": "瑞芯微",
+          "pct_change": 0.13,
+          "turnover_amount": 2108000000.0,
+          "purity_score": 87.8,
+          "role_type": "中军股",
+          "reason": "中国AI 50真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "301236",
+          "name": "软通动力",
+          "pct_change": 2.94,
+          "turnover_amount": 2066000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "中国AI 50真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688018",
+          "name": "乐鑫科技",
+          "pct_change": -0.5,
+          "turnover_amount": 953000000.0,
+          "purity_score": 79,
+          "role_type": "中军股",
+          "reason": "中国AI 50真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "002044",
+          "name": "美年健康",
+          "pct_change": -0.54,
+          "turnover_amount": 837000000.0,
+          "purity_score": 75,
+          "role_type": "中军股",
+          "reason": "中国AI 50真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "600536",
+          "name": "中国软件",
+          "pct_change": -0.07,
+          "turnover_amount": 681000000.0,
+          "purity_score": 75,
+          "role_type": "中军股",
+          "reason": "中国AI 50真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688608",
+          "name": "恒玄科技",
+          "pct_change": 0.0,
+          "turnover_amount": 542000000.0,
+          "purity_score": 75.0,
+          "role_type": "中军股",
+          "reason": "中国AI 50真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        }
+      ],
+      "detail": {
+        "capital_summary": "板块最新成交额约 2014.8 亿元；已映射 8 只成分股，头部样本：英维克, 北方华创, 瑞芯微。",
+        "price_summary": "近7日指数变化 5.0%，近30日变化 -6.3%，用于判断中线位置而非日内交易。",
+        "ma20_position": "强于20日趋势",
+        "ma60_position": "低于中期均线，等待企稳",
+        "ma120_position": "低于中期均线，等待企稳",
+        "structure_flags": [
+          "温和震荡",
+          "成交额居前",
+          "成分股映射已接入"
+        ],
+        "invalidation_rules": [
+          {
+            "rule_description": "板块成交额连续回落",
+            "current_status": "not_triggered",
+            "evidence": "当前导入记录仍有可用成交额，后续需跟踪连续性。"
+          },
+          {
+            "rule_description": "成分股业务纯度不足",
+            "current_status": "partially_triggered",
+            "evidence": "当前纯度为行情与角色 v1 估算，仍需公告、财报和订单验证。"
+          }
+        ],
+        "catalysts": [
+          {
+            "event_name": "西湖景区聚力打造“中国数字第一景” AI科创领跑世界遗产新未来",
+            "event_type": "行业数据",
+            "event_date": "2026-07-08",
+            "importance_score": 60.0,
+            "expected_impact": "验证板块热度能否转化为基本面或订单证据。",
+            "is_realized": false,
+            "market_reaction_after_realized": "未兑现"
+          }
+        ]
+      }
+    },
+    {
+      "theme_id": 1006,
+      "name": "AI手机",
+      "kind": "opportunity",
+      "chain_position": "AI产业链 -> AI应用/智能终端",
+      "chain_node_ids": [
+        "application"
+      ],
+      "metrics": {
+        "fundamental_score": 83.2,
+        "fund_score": 72.5,
+        "heat_score": 66.5,
+        "heat_delta_7d": 10.4,
+        "heat_delta_30d": 3.6,
+        "expectation_gap_score": 51.8,
+        "transmission_score": 68,
+        "overseas_mapping_score": 50,
+        "catalyst_score": 72,
+        "price_position_score": 55.5,
+        "crowding_score": 66.5,
+        "invalidation_score": 24,
+        "fund_outflow_score": 28,
+        "catalyst_realization_score": 50,
+        "low_purity_hype_score": 35,
+        "leader_strength_score": 75.9,
+        "leader_stalling_score": 35
+      },
+      "reason": "同花顺概念真实数据：近7日指数变化10.4%，近30日3.6%，最新成交额1350.0亿元。 驱动事件：第一代豆包AI手机仅技术展示，二代机型即将发售",
+      "action": "跟踪指数强度、成交额延续性和龙头股反馈。",
+      "risk_hint": "该导入使用板块层真实行情，个股业务纯度仍需在详情研究中补充验证。",
+      "confidence": "medium",
+      "evidence_count": 4,
+      "stock_role_type": "板块信号；龙头股：--",
+      "evidence_href": "/themes/1006",
+      "stocks": [
+        {
+          "code": "301489",
+          "name": "思泉新材",
+          "pct_change": 4.62,
+          "turnover_amount": 2253000000.0,
+          "purity_score": 100.0,
+          "role_type": "核心受益股",
+          "reason": "AI手机真实成分股行情映射；角色按成交额、涨跌幅和排序估算为核心受益股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688484",
+          "name": "南芯科技",
+          "pct_change": 1.43,
+          "turnover_amount": 1264000000.0,
+          "purity_score": 99.6,
+          "role_type": "中军股",
+          "reason": "AI手机真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "600745",
+          "name": "*ST闻泰",
+          "pct_change": 2.58,
+          "turnover_amount": 907000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "AI手机真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "603683",
+          "name": "晶华新材",
+          "pct_change": 2.0,
+          "turnover_amount": 449000000.0,
+          "purity_score": 95.0,
+          "role_type": "中军股",
+          "reason": "AI手机真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "603327",
+          "name": "福蓉科技",
+          "pct_change": 1.21,
+          "turnover_amount": 399000000.0,
+          "purity_score": 86.3,
+          "role_type": "中军股",
+          "reason": "AI手机真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688173",
+          "name": "希荻微",
+          "pct_change": 1.08,
+          "turnover_amount": 248000000.0,
+          "purity_score": 76.2,
+          "role_type": "中军股",
+          "reason": "AI手机真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688230",
+          "name": "芯导科技",
+          "pct_change": 2.16,
+          "turnover_amount": 161000000.0,
+          "purity_score": 72.3,
+          "role_type": "中军股",
+          "reason": "AI手机真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688458",
+          "name": "美芯晟",
+          "pct_change": 1.53,
+          "turnover_amount": 128000000.0,
+          "purity_score": 64.5,
+          "role_type": "中军股",
+          "reason": "AI手机真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        }
+      ],
+      "detail": {
+        "capital_summary": "板块最新成交额约 1350.0 亿元；已映射 8 只成分股，头部样本：思泉新材, 南芯科技, *ST闻泰。",
+        "price_summary": "近7日指数变化 10.4%，近30日变化 3.6%，用于判断中线位置而非日内交易。",
+        "ma20_position": "强于20日趋势",
+        "ma60_position": "高于中期均线",
+        "ma120_position": "高于中期均线",
+        "structure_flags": [
+          "放量突破",
+          "成交额居前",
+          "成分股映射已接入"
+        ],
+        "invalidation_rules": [
+          {
+            "rule_description": "板块成交额连续回落",
+            "current_status": "not_triggered",
+            "evidence": "当前导入记录仍有可用成交额，后续需跟踪连续性。"
+          },
+          {
+            "rule_description": "成分股业务纯度不足",
+            "current_status": "partially_triggered",
+            "evidence": "当前纯度为行情与角色 v1 估算，仍需公告、财报和订单验证。"
+          }
+        ],
+        "catalysts": [
+          {
+            "event_name": "第一代豆包AI手机仅技术展示，二代机型即将发售",
+            "event_type": "行业数据",
+            "event_date": "2026-07-08",
+            "importance_score": 65.4,
+            "expected_impact": "验证板块热度能否转化为基本面或订单证据。",
+            "is_realized": false,
+            "market_reaction_after_realized": "未兑现"
+          }
+        ]
+      }
+    },
+    {
+      "theme_id": 1007,
+      "name": "铜缆高速连接",
+      "kind": "opportunity",
+      "chain_position": "AI产业链 -> 光模块/CPO/高速连接",
+      "chain_node_ids": [
+        "optical"
+      ],
+      "metrics": {
+        "fundamental_score": 83.8,
+        "fund_score": 69.0,
+        "heat_score": 67.5,
+        "heat_delta_7d": 10.9,
+        "heat_delta_30d": 7.3,
+        "expectation_gap_score": 51.1,
+        "transmission_score": 68,
+        "overseas_mapping_score": 65,
+        "catalyst_score": 72,
+        "price_position_score": 60.9,
+        "crowding_score": 67.5,
+        "invalidation_score": 24,
+        "fund_outflow_score": 28,
+        "catalyst_realization_score": 50,
+        "low_purity_hype_score": 35,
+        "leader_strength_score": 76.7,
+        "leader_stalling_score": 35
+      },
+      "reason": "同花顺概念真实数据：近7日指数变化10.9%，近30日7.3%，最新成交额1207.6亿元。 驱动事件：多重因素驱动 铜缆高速连接板块表现活跃",
+      "action": "跟踪指数强度、成交额延续性和龙头股反馈。",
+      "risk_hint": "该导入使用板块层真实行情，个股业务纯度仍需在详情研究中补充验证。",
+      "confidence": "medium",
+      "evidence_count": 4,
+      "stock_role_type": "板块信号；龙头股：--",
+      "evidence_href": "/themes/1007",
+      "stocks": [
+        {
+          "code": "600522",
+          "name": "中天科技",
+          "pct_change": 3.52,
+          "turnover_amount": 19968000000.0,
+          "purity_score": 100.0,
+          "role_type": "核心受益股",
+          "reason": "铜缆高速连接真实成分股行情映射；角色按成交额、涨跌幅和排序估算为核心受益股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "601869",
+          "name": "长飞光纤",
+          "pct_change": 10.0,
+          "turnover_amount": 12929000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "铜缆高速连接真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "001267",
+          "name": "汇绿生态",
+          "pct_change": 8.81,
+          "turnover_amount": 4775000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "铜缆高速连接真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "600255",
+          "name": "鑫科材料",
+          "pct_change": 3.15,
+          "turnover_amount": 1746000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "铜缆高速连接真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "300863",
+          "name": "卡倍亿",
+          "pct_change": 4.18,
+          "turnover_amount": 870000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "铜缆高速连接真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "301439",
+          "name": "泓淋电力",
+          "pct_change": 1.49,
+          "turnover_amount": 422000000.0,
+          "purity_score": 83.9,
+          "role_type": "中军股",
+          "reason": "铜缆高速连接真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "301328",
+          "name": "维峰电子",
+          "pct_change": 2.15,
+          "turnover_amount": 355000000.0,
+          "purity_score": 87.9,
+          "role_type": "中军股",
+          "reason": "铜缆高速连接真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "600337",
+          "name": "ST美克",
+          "pct_change": 4.88,
+          "turnover_amount": 73000000.0,
+          "purity_score": 78.0,
+          "role_type": "待验证成分股",
+          "reason": "铜缆高速连接真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        }
+      ],
+      "detail": {
+        "capital_summary": "板块最新成交额约 1207.6 亿元；已映射 8 只成分股，头部样本：中天科技, 长飞光纤, 汇绿生态。",
+        "price_summary": "近7日指数变化 10.9%，近30日变化 7.3%，用于判断中线位置而非日内交易。",
+        "ma20_position": "强于20日趋势",
+        "ma60_position": "高于中期均线",
+        "ma120_position": "高于中期均线",
+        "structure_flags": [
+          "放量突破",
+          "成交额居前",
+          "成分股映射已接入"
+        ],
+        "invalidation_rules": [
+          {
+            "rule_description": "板块成交额连续回落",
+            "current_status": "not_triggered",
+            "evidence": "当前导入记录仍有可用成交额，后续需跟踪连续性。"
+          },
+          {
+            "rule_description": "成分股业务纯度不足",
+            "current_status": "partially_triggered",
+            "evidence": "当前纯度为行情与角色 v1 估算，仍需公告、财报和订单验证。"
+          }
+        ],
+        "catalysts": [
+          {
+            "event_name": "多重因素驱动 铜缆高速连接板块表现活跃",
+            "event_type": "行业数据",
+            "event_date": "2026-07-08",
+            "importance_score": 65.9,
+            "expected_impact": "验证板块热度能否转化为基本面或订单证据。",
+            "is_realized": false,
+            "market_reaction_after_realized": "未兑现"
+          }
+        ]
+      }
+    },
+    {
+      "theme_id": 1008,
+      "name": "消费电子",
+      "kind": "opportunity",
+      "chain_position": "AI产业链 -> AI应用/智能终端",
+      "chain_node_ids": [
+        "application"
+      ],
+      "metrics": {
+        "fundamental_score": 87.8,
+        "fund_score": 65.5,
+        "heat_score": 46.5,
+        "heat_delta_7d": 8.3,
+        "heat_delta_30d": 0.4,
+        "expectation_gap_score": 64.8,
+        "transmission_score": 68,
+        "overseas_mapping_score": 50,
+        "catalyst_score": 72,
+        "price_position_score": 50.5,
+        "crowding_score": 46.5,
+        "invalidation_score": 24,
+        "fund_outflow_score": 28,
+        "catalyst_realization_score": 50,
+        "low_purity_hype_score": 35,
+        "leader_strength_score": 71.5,
+        "leader_stalling_score": 35
+      },
+      "reason": "同花顺行业真实数据：近7日指数变化8.3%，近30日0.4%，最新成交额1131.5亿元。 驱动事件：同花顺行业板块实时摘要",
+      "action": "跟踪指数强度、成交额延续性和龙头股反馈。",
+      "risk_hint": "该导入使用板块层真实行情，个股业务纯度仍需在详情研究中补充验证。",
+      "confidence": "medium",
+      "evidence_count": 4,
+      "stock_role_type": "板块信号；龙头股：波导股份",
+      "evidence_href": "/themes/1008",
+      "stocks": [
+        {
+          "code": "603341",
+          "name": "龙旗科技",
+          "pct_change": 4.42,
+          "turnover_amount": 588000000.0,
+          "purity_score": 100.0,
+          "role_type": "核心受益股",
+          "reason": "消费电子真实成分股行情映射；角色按成交额、涨跌幅和排序估算为核心受益股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "600203",
+          "name": "福日电子",
+          "pct_change": 3.73,
+          "turnover_amount": 486000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "消费电子真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "600130",
+          "name": "波导股份",
+          "pct_change": 5.7,
+          "turnover_amount": 309000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "消费电子真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "300916",
+          "name": "朗特智能",
+          "pct_change": 4.81,
+          "turnover_amount": 173000000.0,
+          "purity_score": 97.6,
+          "role_type": "中军股",
+          "reason": "消费电子真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "300787",
+          "name": "海能实业",
+          "pct_change": 2.88,
+          "turnover_amount": 80000000.0,
+          "purity_score": 70.9,
+          "role_type": "待验证成分股",
+          "reason": "消费电子真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "920267",
+          "name": "鑫汇科",
+          "pct_change": 4.63,
+          "turnover_amount": 18000000.0,
+          "purity_score": 69.9,
+          "role_type": "待验证成分股",
+          "reason": "消费电子真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "920701",
+          "name": "豪声电子",
+          "pct_change": 4.28,
+          "turnover_amount": 18000000.0,
+          "purity_score": 67.8,
+          "role_type": "待验证成分股",
+          "reason": "消费电子真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "603595",
+          "name": "ST东尼",
+          "pct_change": 5.0,
+          "turnover_amount": 8000000.0,
+          "purity_score": 71.0,
+          "role_type": "弹性股",
+          "reason": "消费电子真实成分股行情映射；角色按成交额、涨跌幅和排序估算为弹性股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        }
+      ],
+      "detail": {
+        "capital_summary": "板块最新成交额约 1131.5 亿元；已映射 8 只成分股，头部样本：龙旗科技, 福日电子, 波导股份。",
+        "price_summary": "近7日指数变化 8.3%，近30日变化 0.4%，用于判断中线位置而非日内交易。",
+        "ma20_position": "强于20日趋势",
+        "ma60_position": "高于中期均线",
+        "ma120_position": "高于中期均线",
+        "structure_flags": [
+          "放量突破",
+          "成交额居前",
+          "成分股映射已接入"
+        ],
+        "invalidation_rules": [
+          {
+            "rule_description": "板块成交额连续回落",
+            "current_status": "not_triggered",
+            "evidence": "当前导入记录仍有可用成交额，后续需跟踪连续性。"
+          },
+          {
+            "rule_description": "成分股业务纯度不足",
+            "current_status": "partially_triggered",
+            "evidence": "当前纯度为行情与角色 v1 估算，仍需公告、财报和订单验证。"
+          }
+        ],
+        "catalysts": [
+          {
+            "event_name": "同花顺行业板块实时摘要",
+            "event_type": "行业数据",
+            "event_date": "2026-07-08",
+            "importance_score": 63.3,
+            "expected_impact": "验证板块热度能否转化为基本面或订单证据。",
+            "is_realized": false,
+            "market_reaction_after_realized": "未兑现"
+          }
+        ]
+      }
+    },
+    {
+      "theme_id": 1009,
+      "name": "智谱AI",
+      "kind": "opportunity",
+      "chain_position": "AI产业链 -> AI应用/智能终端",
+      "chain_node_ids": [
+        "application"
+      ],
+      "metrics": {
+        "fundamental_score": 85.8,
+        "fund_score": 62.0,
+        "heat_score": 25.5,
+        "heat_delta_7d": 4.2,
+        "heat_delta_30d": -14.1,
+        "expectation_gap_score": 78.4,
+        "transmission_score": 68,
+        "overseas_mapping_score": 50,
+        "catalyst_score": 72,
+        "price_position_score": 28.8,
+        "crowding_score": 25.5,
+        "invalidation_score": 24,
+        "fund_outflow_score": 28,
+        "catalyst_realization_score": 50,
+        "low_purity_hype_score": 35,
+        "leader_strength_score": 63.3,
+        "leader_stalling_score": 35
+      },
+      "reason": "同花顺概念真实数据：近7日指数变化4.2%，近30日-14.1%，最新成交额445.2亿元。 驱动事件：里昂：智谱在强化学习领域取得重大胜利 予“持有”评级",
+      "action": "跟踪指数强度、成交额延续性和龙头股反馈。",
+      "risk_hint": "该导入使用板块层真实行情，个股业务纯度仍需在详情研究中补充验证。",
+      "confidence": "medium",
+      "evidence_count": 4,
+      "stock_role_type": "板块信号；龙头股：--",
+      "evidence_href": "/themes/1009",
+      "stocks": [
+        {
+          "code": "300607",
+          "name": "拓斯达",
+          "pct_change": 1.65,
+          "turnover_amount": 1677000000.0,
+          "purity_score": 100.0,
+          "role_type": "核心受益股",
+          "reason": "智谱AI真实成分股行情映射；角色按成交额、涨跌幅和排序估算为核心受益股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "002657",
+          "name": "中科金财",
+          "pct_change": 4.5,
+          "turnover_amount": 1673000000.0,
+          "purity_score": 100.0,
+          "role_type": "中军股",
+          "reason": "智谱AI真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "920592",
+          "name": "华信永道",
+          "pct_change": 1.15,
+          "turnover_amount": 175000000.0,
+          "purity_score": 79.9,
+          "role_type": "中军股",
+          "reason": "智谱AI真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "000710",
+          "name": "贝瑞基因",
+          "pct_change": 2.65,
+          "turnover_amount": 97000000.0,
+          "purity_score": 75.5,
+          "role_type": "待验证成分股",
+          "reason": "智谱AI真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "605069",
+          "name": "正和生态",
+          "pct_change": 10.02,
+          "turnover_amount": 88000000.0,
+          "purity_score": 84.6,
+          "role_type": "弹性股",
+          "reason": "智谱AI真实成分股行情映射；角色按成交额、涨跌幅和排序估算为弹性股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "601801",
+          "name": "皖新传媒",
+          "pct_change": 0.96,
+          "turnover_amount": 54000000.0,
+          "purity_score": 52.2,
+          "role_type": "待验证成分股",
+          "reason": "智谱AI真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "603209",
+          "name": "兴通股份",
+          "pct_change": 1.54,
+          "turnover_amount": 49000000.0,
+          "purity_score": 55.1,
+          "role_type": "待验证成分股",
+          "reason": "智谱AI真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "688244",
+          "name": "永信至诚",
+          "pct_change": 1.03,
+          "turnover_amount": 31000000.0,
+          "purity_score": 49.9,
+          "role_type": "待验证成分股",
+          "reason": "智谱AI真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        }
+      ],
+      "detail": {
+        "capital_summary": "板块最新成交额约 445.2 亿元；已映射 8 只成分股，头部样本：拓斯达, 中科金财, 华信永道。",
+        "price_summary": "近7日指数变化 4.2%，近30日变化 -14.1%，用于判断中线位置而非日内交易。",
+        "ma20_position": "强于20日趋势",
+        "ma60_position": "低于中期均线，等待企稳",
+        "ma120_position": "低于中期均线，等待企稳",
+        "structure_flags": [
+          "温和震荡",
+          "成交额居前",
+          "成分股映射已接入"
+        ],
+        "invalidation_rules": [
+          {
+            "rule_description": "板块成交额连续回落",
+            "current_status": "not_triggered",
+            "evidence": "当前导入记录仍有可用成交额，后续需跟踪连续性。"
+          },
+          {
+            "rule_description": "成分股业务纯度不足",
+            "current_status": "partially_triggered",
+            "evidence": "当前纯度为行情与角色 v1 估算，仍需公告、财报和订单验证。"
+          }
+        ],
+        "catalysts": [
+          {
+            "event_name": "里昂：智谱在强化学习领域取得重大胜利 予“持有”评级",
+            "event_type": "行业数据",
+            "event_date": "2026-07-08",
+            "importance_score": 59.2,
+            "expected_impact": "验证板块热度能否转化为基本面或订单证据。",
+            "is_realized": false,
+            "market_reaction_after_realized": "未兑现"
+          }
+        ]
+      }
+    },
+    {
+      "theme_id": 1010,
+      "name": "AI语料",
+      "kind": "opportunity",
+      "chain_position": "AI产业链 -> AI应用/智能终端",
+      "chain_node_ids": [
+        "application"
+      ],
+      "metrics": {
+        "fundamental_score": 84.3,
+        "fund_score": 58.5,
+        "heat_score": 26.5,
+        "heat_delta_7d": 4.3,
+        "heat_delta_30d": -13.2,
+        "expectation_gap_score": 77.8,
+        "transmission_score": 68,
+        "overseas_mapping_score": 50,
+        "catalyst_score": 72,
+        "price_position_score": 30.2,
+        "crowding_score": 26.5,
+        "invalidation_score": 24,
+        "fund_outflow_score": 28,
+        "catalyst_realization_score": 50,
+        "low_purity_hype_score": 35,
+        "leader_strength_score": 63.6,
+        "leader_stalling_score": 35
+      },
+      "reason": "同花顺概念真实数据：近7日指数变化4.3%，近30日-13.2%，最新成交额372.9亿元。 驱动事件：为AI立规矩 “可信AI语料发展与治理全球倡议”发布",
+      "action": "跟踪指数强度、成交额延续性和龙头股反馈。",
+      "risk_hint": "该导入使用板块层真实行情，个股业务纯度仍需在详情研究中补充验证。",
+      "confidence": "medium",
+      "evidence_count": 4,
+      "stock_role_type": "板块信号；龙头股：--",
+      "evidence_href": "/themes/1010",
+      "stocks": [
+        {
+          "code": "300033",
+          "name": "同花顺",
+          "pct_change": 1.09,
+          "turnover_amount": 10656000000.0,
+          "purity_score": 100.0,
+          "role_type": "核心受益股",
+          "reason": "AI语料真实成分股行情映射；角色按成交额、涨跌幅和排序估算为核心受益股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "605186",
+          "name": "健麾信息",
+          "pct_change": 1.09,
+          "turnover_amount": 265000000.0,
+          "purity_score": 94.3,
+          "role_type": "中军股",
+          "reason": "AI语料真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "300609",
+          "name": "汇纳科技",
+          "pct_change": 3.72,
+          "turnover_amount": 188000000.0,
+          "purity_score": 96.9,
+          "role_type": "中军股",
+          "reason": "AI语料真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "600825",
+          "name": "新华传媒",
+          "pct_change": 3.45,
+          "turnover_amount": 108000000.0,
+          "purity_score": 81.7,
+          "role_type": "中军股",
+          "reason": "AI语料真实成分股行情映射；角色按成交额、涨跌幅和排序估算为中军股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "000710",
+          "name": "贝瑞基因",
+          "pct_change": 2.65,
+          "turnover_amount": 97000000.0,
+          "purity_score": 71.5,
+          "role_type": "待验证成分股",
+          "reason": "AI语料真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "002343",
+          "name": "慈文传媒",
+          "pct_change": 0.83,
+          "turnover_amount": 70000000.0,
+          "purity_score": 53.4,
+          "role_type": "待验证成分股",
+          "reason": "AI语料真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "600308",
+          "name": "华泰股份",
+          "pct_change": 0.94,
+          "turnover_amount": 35000000.0,
+          "purity_score": 49.8,
+          "role_type": "待验证成分股",
+          "reason": "AI语料真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        },
+        {
+          "code": "002908",
+          "name": "德生科技",
+          "pct_change": 0.71,
+          "turnover_amount": 35000000.0,
+          "purity_score": 48.5,
+          "role_type": "待验证成分股",
+          "reason": "AI语料真实成分股行情映射；角色按成交额、涨跌幅和排序估算为待验证成分股。",
+          "risks": [
+            "业务收入占比、订单和客户质量仍需公告/财报验证"
+          ]
+        }
+      ],
+      "detail": {
+        "capital_summary": "板块最新成交额约 372.9 亿元；已映射 8 只成分股，头部样本：同花顺, 健麾信息, 汇纳科技。",
+        "price_summary": "近7日指数变化 4.3%，近30日变化 -13.2%，用于判断中线位置而非日内交易。",
+        "ma20_position": "强于20日趋势",
+        "ma60_position": "低于中期均线，等待企稳",
+        "ma120_position": "低于中期均线，等待企稳",
+        "structure_flags": [
+          "温和震荡",
+          "成交额居前",
+          "成分股映射已接入"
+        ],
+        "invalidation_rules": [
+          {
+            "rule_description": "板块成交额连续回落",
+            "current_status": "not_triggered",
+            "evidence": "当前导入记录仍有可用成交额，后续需跟踪连续性。"
+          },
+          {
+            "rule_description": "成分股业务纯度不足",
+            "current_status": "partially_triggered",
+            "evidence": "当前纯度为行情与角色 v1 估算，仍需公告、财报和订单验证。"
+          }
+        ],
+        "catalysts": [
+          {
+            "event_name": "为AI立规矩 “可信AI语料发展与治理全球倡议”发布",
+            "event_type": "行业数据",
+            "event_date": "2026-07-08",
+            "importance_score": 59.3,
+            "expected_impact": "验证板块热度能否转化为基本面或订单证据。",
+            "is_realized": false,
+            "market_reaction_after_realized": "未兑现"
+          }
+        ]
+      }
+    }
+  ]
+}
